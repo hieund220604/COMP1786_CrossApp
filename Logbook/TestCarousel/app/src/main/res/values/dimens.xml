@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="pager_peek">48dp</dimen>
+
+    <!-- Card sizing (3:4 aspect) - adjust once to taste -->
+    <dimen name="card_width">350dp</dimen>
+    <dimen name="card_height">420dp</dimen>
+
+    <!-- Side padding applied to ViewPager2 to allow adjacent pages to peek -->
+    <dimen name="viewpager_side_padding">48dp</dimen>
+
+    <!-- Navigation button sizing -->
+    <dimen name="nav_button_size">90dp</dimen>
+    <!-- Keep user's requested negative margin but expose as dimen -->
+    <dimen name="nav_button_negative_margin">-10dp</dimen>
+</resources>

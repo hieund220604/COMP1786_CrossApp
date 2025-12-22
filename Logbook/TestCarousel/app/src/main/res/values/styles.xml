@@ -1,0 +1,13 @@
+<resources>
+    <!-- Toolbar -->
+    <style name="Widget.ImageViewer.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="titleTextColor">@color/md_on_primary</item>
+        <item name="subtitleTextColor">@color/md_on_primary</item>
+    </style>
+
+    <style name="TextAppearance.ImageViewer.ToolbarTitle"
+        parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/md_on_primary</item>
+    </style>
+</resources>

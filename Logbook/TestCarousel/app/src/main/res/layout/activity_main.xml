@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="horizontal"
+        android:overScrollMode="never" />
+
+    <!-- Forward button (right side) -->
+    <ImageButton
+        android:id="@+id/btnForward"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center_vertical|end"
+        android:layout_marginEnd="@dimen/nav_button_negative_margin"
+        android:adjustViewBounds="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clipToPadding="false"
+        android:contentDescription="@string/next_button_description"
+        android:importantForAccessibility="yes"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/right"
+        android:elevation="8dp"
+        android:clickable="true" />
+
+    <!-- Backward button (left side) -->
+    <ImageButton
+        android:id="@+id/btnBackward"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center_vertical|start"
+        android:layout_marginStart="@dimen/nav_button_negative_margin"
+        android:adjustViewBounds="true"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clipToPadding="false"
+        android:contentDescription="@string/prev_button_description"
+        android:importantForAccessibility="yes"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/left"
+        android:elevation="8dp"
+        android:clickable="true" />
+</FrameLayout>
